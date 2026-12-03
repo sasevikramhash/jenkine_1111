@@ -4,7 +4,7 @@ pipeline{
    parameters{
     choice(
      name : 'Environment',
-     choice: ['test','Promote','Deploy'],
+     choices: ['test','Promote','Deploy'],
      description: 'Enter correct environment:'
    )
    }
