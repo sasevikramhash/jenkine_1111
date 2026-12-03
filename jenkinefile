@@ -1,0 +1,18 @@
+pipeline{
+   agent any
+   
+   parameters{
+    choice(
+     name : 'Environment',
+     choice: ['test','Promote','Deploy'],
+     description: 'Enter correct environment:'
+   )
+   }
+   stages{
+     stage('Deploy'){
+       steps{
+        echo 'deploy _to ${params.Environment}'
+       }
+      }
+    }
+}
